@@ -1,6 +1,6 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { motion, HTMLMotionProps } from 'framer-motion';
 import { cn } from '@/lib/utils';
 import { ReactNode } from 'react';
 
@@ -17,7 +17,7 @@ export function GlassCard({ children, className }: GlassCardProps) {
     );
 }
 
-interface GradientButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
+interface GradientButtonProps extends HTMLMotionProps<"button"> {
     children: ReactNode;
     variant?: 'primary' | 'secondary' | 'outline';
 }
